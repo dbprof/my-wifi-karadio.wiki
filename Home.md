@@ -4,37 +4,43 @@
 Среди них есть и эфирные и работающие только в Интернет.
 Хочу вам рассказать, как сделать удобное устройство для прослушивания Интернет радиостанций без использования компьютера.
 Один из самых известных проектов такого устройства - это KaRadio.
-Для сборки понадобится:
-* 1 х Кабель-канал 40x16 мм цвет белый, 2 м - 53р.
-https://leroymerlin.ru/product/kabel-kanal-40x16-mm-cvet-belyy-82411065/
-* 2 х Соединитель плоских каналов 55х110 - 58р.
-https://leroymerlin.ru/product/soedinitel-ploskih-kanalov-55h110-18156185/
-* 1 х Труба канализационная c шумопоглощением EQUATION D 50 мм L 0.25м полипропилен - 48р.
-https://leroymerlin.ru/product/truba-kanalizacionnaya-c-shumopogloshcheniem-equation-d-50-mm-l-0-25m-polipropilen-81953276/
-* 1 х Петля мебельная карточная Левша универсальная, 24х22 мм - 27р.
-https://leroymerlin.ru/product/petlya-mebelnaya-kartochnaya-levsha-universalnaya-13181912/
-* 1 х Arduino NANO - 155р.
-https://aliexpress.ru/item/32989224656.html
-* 2 х ИК-сенсор - 26р.
-https://aliexpress.ru/item/32465285698.html
-* 2 х Серво SG90 - 64р.
-https://aliexpress.ru/item/32895148020.html
-* 1 х Бипер, пассивный звуковой модуль - 49р.(2шт.)
-https://aliexpress.ru/item/1893742787.html
-* 1 х Красная кнопка - 95р.(5шт.)
-https://aliexpress.ru/item/32704947684.html
-* 1 х ЖК-дисплей - 143р.
-https://aliexpress.ru/item/32652600313.html
-* 2 х RGB светодиод - 547р.(50шт.)
-https://aliexpress.ru/item/32584200777.html
-* 1 х Mini USB разъем - 46р.(5шт.)
+
+Для сборки потребуется:
+* 1 х Коробка распределительная Экопласт 85х85х40 мм цвет серый, IP44
+https://leroymerlin.ru/product/korobka-raspredelitelnaya-ekoplast-85h85h40-mm-cvet-seryy-12464451/
+* 1 х ESP8266 NodeMcu Lua v3
+https://aliexpress.ru/item/32779189539.html
+* 1 х Модуль записи MP3 VS1053
+https://aliexpress.ru/item/32354143509.html
+* 1 х разъем micro usb
 https://aliexpress.ru/item/4000216515466.html
+* 1 х Энкодер
+https://aliexpress.ru/item/32917680841.html
+* 1 х Arduino NANO
+https://aliexpress.ru/item/32989224656.html
+* 1 х OLED Display
+https://aliexpress.ru/item/32835854912.html
+* 3 х Однорядный штыревой разъем PCB
+https://aliexpress.ru/item/32597304567.html
+* 1 х Макет печатной платы
+https://aliexpress.ru/item/32616526051.html
+
+ИНСТРУКЦИЯ (видео ниже):
+1. Сборка по схеме ниже
+2. Скачать архив с GitHub (https://github.com/dbprof/my-wifi-karadio)
+3. Запустить ESP8266 DOWNLOAD TOOL V3.8.5 (https://www.espressif.com/en/support/download/other-tools)
+4. Выбрать в интерфейсе программы соответствующие файлы из директории "esp8266", как на картинке и прошить ESP8266
+5. При помощи Arduino IDE прошить плату Arduino NANO соответствующими скетчами из директории "arduino"
+6. Включить общее питание и подключиться к WiFi точке доступа WifiKaRadio
+7. В браузере набрать адрес ESP8266 по умолчанию 192.168.4.1
+8. На закладке SETTING ввести имя вашей точки доступа и пароль к ней, а после этого нажать "Validate" и перезагрузить
+9. В случае успешного подключения ESP8266 получит адрес от вашей точки доступа, если не подключилась, то можно повторить предидущие шаги
+10. Переподключиться по полученному от точки доступа адресу и в закладке EDIT завести необходимые вам адреса интернет радиостанций либо в разделе "Stations Save & Restore" выбрать файл из архива с именем WebStations.txt и нажать "Restore Station to WebRadio"
+11. В закладке RADIO раздела "Station control" выбирайте из комбо бокса радиостанцию и нажимайте кнопку проигрывания (бывает, что поток недоступен или не читается, значит есть проблемы с сигналом WiFi или доступом к потоку в Интернет)
+12. Устройство также управляется при помощи энкодера: вращение - изменение громкости, нажати и вращение - переключение станций, нажатие - вкл/выкл.
 
 Схема подключения:
 ![Схема подключения](https://github.com/dbprof/hot-wheels-speed-track/blob/master/schema.png)
 
 Видео сборки:
 [![Видео](https://github.com/dbprof/hot-wheels-speed-track/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
-
-Видео показ работы:
-[![Видео](https://github.com/dbprof/hot-wheels-speed-track/blob/master/video2.png)](https://youtu.be/L8g52qN8nvk)
