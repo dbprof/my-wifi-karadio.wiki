@@ -40,7 +40,7 @@ https://aliexpress.ru/item/32616526051.html
 12. Устройство также управляется при помощи энкодера: вращение - изменение громкости, нажати и вращение - переключение станций, нажатие - вкл/выкл.
 
 Схема подключения:
-![Схема подключения](https://github.com/dbprof/hot-wheels-speed-track/blob/master/schema.png)
+![Схема подключения](https://github.com/dbprof/my-wifi-karadio/blob/master/schema.png)
 
 Видео сборки:
-[![Видео](https://github.com/dbprof/hot-wheels-speed-track/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
+[![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
