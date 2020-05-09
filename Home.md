@@ -3,7 +3,7 @@
 Вот и у меня есть несколько любимых радиостанций, которые я включаю на компьютере.
 Среди них есть и эфирные и работающие только в Интернет.
 Хочу вам рассказать, как сделать удобное устройство для прослушивания Интернет радиостанций без использования компьютера.
-Один из самых известных проектов такого устройства - это KaRadio.
+Один из самых известных проектов такого устройства - это [Ka-Radio](https://github.com/karawin/Ka-Radio).
 
 Для сборки потребуется:
 * 1 х Коробка распределительная Экопласт 85х85х40 мм цвет серый, IP44
@@ -25,11 +25,11 @@ https://aliexpress.ru/item/32597304567.html
 * 1 х Макет печатной платы
 https://aliexpress.ru/item/32616526051.html
 
-ИНСТРУКЦИЯ (видео ниже):
-1. Сборка по схеме ниже
+ИНСТРУКЦИЯ (видеоинструкция ниже):
+1. Сборка по [схеме](https://github.com/dbprof/my-wifi-karadio/blob/master/schema.png) ниже
 2. Скачать архив с GitHub (https://github.com/dbprof/my-wifi-karadio)
 3. Запустить ESP8266 DOWNLOAD TOOL V3.8.5 (https://www.espressif.com/en/support/download/other-tools)
-4. Выбрать в интерфейсе программы соответствующие файлы из директории "esp8266", как на картинке и прошить ESP8266
+4. Выбрать в интерфейсе программы соответствующие файлы из директории "esp8266", как на [картинке](https://github.com/dbprof/my-wifi-karadio/blob/master/DownloadTool.png) и прошить ESP8266
 5. При помощи Arduino IDE прошить плату Arduino NANO соответствующими скетчами из директории "arduino"
 6. Включить общее питание и подключиться к WiFi точке доступа WifiKaRadio
 7. В браузере набрать адрес ESP8266 по умолчанию 192.168.4.1
@@ -41,6 +41,9 @@ https://aliexpress.ru/item/32616526051.html
 
 Схема подключения:
 ![Схема подключения](https://github.com/dbprof/my-wifi-karadio/blob/master/schema.png)
+
+Установки для прошивки esp8266:
+![Список файлов для прошивки esp8266](https://github.com/dbprof/my-wifi-karadio/blob/master/DownloadTool.png)
 
 Видео сборки:
 [![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
