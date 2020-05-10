@@ -46,4 +46,4 @@ https://aliexpress.ru/item/32616526051.html
 ![Список файлов для прошивки esp8266](https://github.com/dbprof/my-wifi-karadio/blob/master/DownloadTool.png)
 
 Видео сборки:
-[![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
+[![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/e8Mtywe9EV4)
