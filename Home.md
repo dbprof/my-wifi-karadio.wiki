@@ -5,6 +5,8 @@
 Хочу вам рассказать, как сделать удобное устройство для прослушивания Интернет радиостанций без использования компьютера.
 Один из самых известных проектов такого устройства - это [Ka-Radio](https://github.com/karawin/Ka-Radio).
 
+Видео сборки:
+[![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/e8Mtywe9EV4)
 Для сборки потребуется:
 * 1 х Коробка распределительная Экопласт 85х85х40 мм цвет серый, IP44
 https://leroymerlin.ru/product/korobka-raspredelitelnaya-ekoplast-85h85h40-mm-cvet-seryy-12464451/
@@ -44,6 +46,3 @@ https://aliexpress.ru/item/32616526051.html
 
 Установки для прошивки esp8266:
 ![Список файлов для прошивки esp8266](https://github.com/dbprof/my-wifi-karadio/blob/master/DownloadTool.png)
-
-Видео сборки:
-[![Видео](https://github.com/dbprof/my-wifi-karadio/blob/master/video.png)](https://youtu.be/e8Mtywe9EV4)
